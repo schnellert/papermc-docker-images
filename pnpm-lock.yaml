@@ -187,10 +187,10 @@ importers:
     devDependencies:
       prettier:
         specifier: ^3.9.10
-        version: 3.10.2
+        version: 3.10.3
       prettier-plugin-sh:
         specifier: ^0.20.2
-        version: 0.20.2(prettier@3.10.2)
+        version: 0.20.2(prettier@3.10.3)
 
 packages:
 
@@ -225,8 +225,8 @@ packages:
     peerDependencies:
       prettier: ^3.6.0
 
-  prettier@3.10.2:
-    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -255,12 +255,12 @@ snapshots:
       '@reteps/dockerfmt-linux-arm64': 0.5.4
       '@reteps/dockerfmt-linux-x64': 0.5.4
 
-  prettier-plugin-sh@0.20.2(prettier@3.10.2):
+  prettier-plugin-sh@0.20.2(prettier@3.10.3):
     dependencies:
       '@reteps/dockerfmt': 0.5.4
-      prettier: 3.10.2
+      prettier: 3.10.3
       sh-syntax: 0.7.0
 
-  prettier@3.10.2: {}
+  prettier@3.10.3: {}
 
   sh-syntax@0.7.0: {}
