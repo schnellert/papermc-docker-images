@@ -1,4 +1,4 @@
-FROM eclipse-temurin:8-jre-jammy@sha256:06a8d63a1eadcea9d40af631e1a1ae98a89610d1c077f768f80a39fd37a9db12
+FROM eclipse-temurin:8-jre-jammy@sha256:39e88709ef8f55a5d0f5440644a8b202df71495da7a8276945cde80a19969e74
 
 # Prepares the directories
 RUN mkdir -p /app /data \
