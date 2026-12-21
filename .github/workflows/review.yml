@@ -135,7 +135,7 @@ jobs:
           persist-credentials: false
 
       - name: Build Docker Image
-        uses: skriptfabrik/github-actions/build-docker-image@082c7ed581c9859f8f3775c0eb174a6eb802e07e # main
+        uses: skriptfabrik/github-actions/build-docker-image@9550ed6f5e85b323af5ea78328deba4cb57c1546 # main
         with:
           build-args: |
             DOWNLOAD_URL=${{ matrix.download }}
